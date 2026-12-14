@@ -2508,7 +2508,7 @@ const lessonContent = {
                 <li><strong>Lấy lòng trắng trứng:</strong> Kéo ống nhỏ giọt (bầu đỏ) vào cốc <em>Lòng trắng trứng</em> để hút dung dịch, sau đó kéo lên miệng ống nghiệm để nhỏ vào.</li>
                 <li><strong>Thêm dung dịch HCl:</strong> Kéo ống nhỏ giọt (bầu xanh) nhúng vào lọ <em>HCl</em> để hút acid, rồi nhỏ vào ống nghiệm chứa lòng trắng trứng.</li>
                 <li><strong>Quan sát vĩ mô:</strong> Nhấn nút màu vàng <strong>QUAN SÁT VĨ MÔ</strong> bên trái để quan sát hiện tượng xảy ra trong ống nghiệm.</li>
-                <li><strong>Quan sát vi mô:</strong> Nhấn nút màu xanh <strong>QUAN SÁT VI MÔ</strong> bên phải để tìm hiểu sự biến đổi cấu trúc phân tử protein trên bảng.</li>
+                <li><strong>Quan sát vi mô:</strong> Nhấn nút màu xanh <strong>QUAN SÁT VI MÔ</strong> bên phải để tìm hiểu sự biến đổi cấu trúc phân tử protein.</li>
             </ol>
         `
     },
