@@ -2531,16 +2531,17 @@ const lessonContent = {
             </p>
         `
     },
-    apply: {
+        apply: {
         title: "4. Vận dụng thực tiễn",
         html: `
-            <p><strong>Câu hỏi vận dụng:</strong> Trong đời sống, khi một người vô tình uống nhầm phải acid mạnh hoặc muối kim loại nặng (như muối chì, thủy ngân), biện pháp sơ cứu ban đầu tại nhà trước khi đưa đi bệnh viện là cho nạn nhân uống nhiều lòng trắng trứng hoặc sữa tươi. Cách làm này dựa trên tính chất nào của protein?</p>
-            <button type="button" class="quiz-option" data-correct="false">A. Protein trung hòa hoàn toàn acid tạo thành muối ăn vô hại.</button>
-            <button type="button" class="quiz-option" data-correct="true">B. Protein bị đông tụ khi gặp acid hoặc ion kim loại nặng, giúp giữ lại chất độc và hạn chế hấp thu vào cơ thể.</button>
-            <button type="button" class="quiz-option" data-correct="false">C. Protein phân hủy nhanh acid thành khí thoát ra ngoài.</button>
+            <p><strong>Câu hỏi vận dụng:</strong> Khi gặp trường hợp uống nhầm hóa chất có chứa muối kim loại nặng (như muối chì, thủy ngân) hoặc một số hóa chất gây ngộ độc, việc đầu tiên cần làm là <strong>gọi ngay cấp cứu 115</strong> và tuân theo hướng dẫn của nhân viên y tế. Trong lúc chờ hỗ trợ y tế (nếu nạn nhân còn tỉnh táo, không nôn ói và được nhân viên y tế cho phép), có thể cho uống sữa tươi hoặc lòng trắng trứng. Biện pháp hỗ trợ này dựa trên tính chất nào của protein?</p>
+            <button type="button" class="quiz-option" data-correct="false">A. Protein trung hòa hoàn toàn hóa chất tạo thành muối ăn vô hại.</button>
+            <button type="button" class="quiz-option" data-correct="true">B. Protein bị đông tụ khi gặp ion kim loại nặng hoặc acid, giúp kết tủa và hạn chế sự hấp thu chất độc vào cơ thể.</button>
+            <button type="button" class="quiz-option" data-correct="false">C. Protein phân hủy nhanh chất độc thành khí thoát ra ngoài.</button>
             <div class="quiz-feedback" id="quizFeedback" hidden></div>
         `,
-        feedbackCorrect: "✅ Hoàn toàn chính xác! Protein trong lòng trắng trứng và sữa sẽ kết hợp, đông tụ với acid hoặc ion kim loại nặng, tạo lớp màng bảo vệ niêm mạc dạ dày và ngăn chất độc ngấm vào máu.",
+        feedbackCorrect: "✅ Hoàn toàn chính xác! Protein trong lòng trắng trứng và sữa sẽ kết hợp, đông tụ với các ion kim loại nặng hoặc acid, hạn chế chất độc ngấm vào cơ thể. 
+        <strong>Lưu ý an toàn:</strong> Luôn gọi 115 và làm theo chỉ dẫn y tế trước tiên; tuyệt đối không tự ý gây nôn hoặc ép uống khi nạn nhân bất tỉnh hay uống nhầm acid ăn mòn mạnh.",
         feedbackWrong: "❌ Chưa đúng rồi! Gợi ý: Hãy nhớ lại hiện tượng vừa xảy ra trong ống nghiệm khi lòng trắng trứng gặp HCl."
     }
 };
