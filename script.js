@@ -2540,8 +2540,7 @@ const lessonContent = {
             <button type="button" class="quiz-option" data-correct="false">C. Protein phân hủy nhanh chất độc thành khí thoát ra ngoài.</button>
             <div class="quiz-feedback" id="quizFeedback" hidden></div>
         `,
-        feedbackCorrect: "✅ Hoàn toàn chính xác! Protein trong lòng trắng trứng và sữa sẽ kết hợp, đông tụ với các ion kim loại nặng hoặc acid, hạn chế chất độc ngấm vào cơ thể. 
-        <strong>Lưu ý an toàn:</strong> Luôn gọi 115 và làm theo chỉ dẫn y tế trước tiên; tuyệt đối không tự ý gây nôn hoặc ép uống khi nạn nhân bất tỉnh hay uống nhầm acid ăn mòn mạnh.",
+        feedbackCorrect: "✅ Hoàn toàn chính xác! Protein trong lòng trắng trứng và sữa sẽ kết hợp, đông tụ với các ion kim loại nặng hoặc acid, hạn chế chất độc ngấm vào cơ thể. <strong>Lưu ý an toàn:</strong> Luôn gọi 115 và làm theo chỉ dẫn y tế trước tiên; tuyệt đối không tự ý gây nôn hoặc ép uống khi nạn nhân bất tỉnh hay uống nhầm acid ăn mòn mạnh.",
         feedbackWrong: "❌ Chưa đúng rồi! Gợi ý: Hãy nhớ lại hiện tượng vừa xảy ra trong ống nghiệm khi lòng trắng trứng gặp HCl."
     }
 };
