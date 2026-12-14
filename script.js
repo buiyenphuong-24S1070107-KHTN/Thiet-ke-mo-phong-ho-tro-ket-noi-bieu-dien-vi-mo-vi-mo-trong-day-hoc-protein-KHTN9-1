@@ -2510,6 +2510,11 @@ const lessonContent = {
                 <li><strong>Quan sát vĩ mô:</strong> Nhấn nút màu vàng <strong>QUAN SÁT VĨ MÔ</strong> bên trái để quan sát hiện tượng xảy ra trong ống nghiệm.</li>
                 <li><strong>Quan sát vi mô:</strong> Nhấn nút màu xanh <strong>QUAN SÁT VI MÔ</strong> bên phải để tìm hiểu sự biến đổi cấu trúc phân tử protein.</li>
             </ol>
+            <div class="quiz-feedback" style="display: block; margin-top: 12px;">
+                <strong>⚠️ Nguyên tắc an toàn và Hóa học xanh:</strong><br>
+                - Dung dịch <em>hydrochloric acid</em> (HCl) có tính ăn mòn, khi làm thí nghiệm thực tế cần đeo kính bảo hộ, găng tay và tránh để acid bắn vào da hoặc mắt.<br>
+                - Chỉ sử dụng lượng nhỏ hóa chất ở quy mô ống nghiệm để tiết kiệm và hạn chế phát thải ra môi trường.
+            </div>
         `
     },
     conclude: {
@@ -2521,6 +2526,9 @@ const lessonContent = {
                 <strong>📌 Kết luận trọng tâm:</strong><br>
                 Protein bị đông tụ khi đun nóng hoặc khi có tác dụng của acid, base và một số muối kim loại nặng.
             </div>
+            <p style="font-size: 0.9em; color: #546e7a; margin-top: 10px;">
+                <em>* Giả định mô hình hóa: Kích thước và tốc độ chuyển động của các phân tử nước, ion H<sup>+</sup> và chuỗi protein được phóng đại, làm chậm lại so với thực tế để trực quan hóa quá trình biến tính và kết tụ.</em>
+            </p>
         `
     },
     apply: {
