@@ -2511,7 +2511,7 @@ const lessonContent = {
                 <li><strong>Quan sát vi mô:</strong> Nhấn nút màu xanh <strong>QUAN SÁT VI MÔ</strong> bên phải để tìm hiểu sự biến đổi cấu trúc phân tử protein.</li>
             </ol>
             <div class="quiz-feedback" style="display: block; margin-top: 12px;">
-                <strong>⚠️ Nguyên tắc an toàn và Hóa học xanh:</strong><br>
+                <strong>⚠️ Nguyên tắc an toàn và hóa học xanh:</strong><br>
                 - Dung dịch <em>hydrochloric acid</em> (HCl) có tính ăn mòn, khi làm thí nghiệm thực tế cần đeo kính bảo hộ, găng tay và tránh để acid bắn vào da hoặc mắt.<br>
                 - Chỉ sử dụng lượng nhỏ hóa chất ở quy mô ống nghiệm để tiết kiệm và hạn chế phát thải ra môi trường.
             </div>
